@@ -1,5 +1,5 @@
 // Indikator bahwa file JS berhasil dimuat
-console.log("JavaScript Poliban DigiCraft Studio siap.")
+console.log("JavaScript Poliban DigiCraft Studio siap digunakan.")
 
 
 /* A. LOGIKA UNTUK HALAMAN PRODUK (produk.html) */
@@ -45,7 +45,7 @@ function hitungEstimasi() {
 let jumlahLink = 1;
 
 // Fungsi Menambah Inputan Link Referensi Baru
-function tambahInputLink () {
+function tambahInputLink() {
     jumlahLink++;
 
     // 1. Ambil elemen wadah penampung
